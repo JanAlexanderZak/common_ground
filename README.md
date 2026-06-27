@@ -2,7 +2,7 @@
 
 Markdown-based toolchain for typed, layered argument graphs. The format encodes empirical facts, mechanisms, values, and policies as layered statements with explicit evidence, actor attribution, and data references — all in plain Markdown that renders sensibly on GitHub.
 
-Runs on https://janalexanderzak.github.io/common-ground
+Runs on https://janalexanderzak.github.io/common_ground
 
 ## Format example
 
